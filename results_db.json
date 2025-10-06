@@ -1,0 +1,21 @@
+{
+  "mina_test_1": {
+    "score": 7,
+    "time_taken": "2h 45m",
+    "answers": {
+      "Q1": {
+        "selected": "Yard management",
+        "correct": true
+      },
+      "Q2": {
+        "selected": "Storage bin",
+        "correct": false,
+        "correct_answer": "Storage type"
+      },
+      "Q3": {
+        "selected": "HU type",
+        "correct": true
+      }
+    }
+  }
+}
