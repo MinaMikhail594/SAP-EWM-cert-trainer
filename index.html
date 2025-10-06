@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SAP EWM Certification Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="start-screen">
+      <h1>SAP EWM Certification Trainer</h1>
+      <button onclick="startTest()">Start Test</button>
+    </div>
+    <div id="test-screen" style="display:none;">
+      <div id="timer">Time Left: 180:00</div>
+      <div id="progress">Question 1 of 80</div>
+      <div id="question-container"></div>
+      <button onclick="nextQuestion()">Next</button>
+    </div>
+    <div id="result-screen" style="display:none;">
+      <h2>Test Completed</h2>
+      <div id="statistics"></div>
+      <button onclick="restartTest()">Restart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
